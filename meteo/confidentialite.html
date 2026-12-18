@@ -3,81 +3,126 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Politique de confidentialité — Alertes Pluie &amp; Vent</title>
 <style>
-:root{color-scheme:light dark;--ink:#10233f;--bg:#f4f7fb;--card:#fff;--mut:#5b6b82;--acc:#1b4fa8}
-@media (prefers-color-scheme:dark){:root{--ink:#e6eef9;--bg:#0b1522;--card:#162435;--mut:#93a4bc;--acc:#6aa6ff}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:720px;margin:0 auto;padding:32px 18px 60px}
-h1{font-size:26px;margin:0 0 4px}
-h2{font-size:19px;margin:28px 0 6px}
+:root{color-scheme:light dark;--ink:#10233f;--bg:#f4f7fb;--card:#fff;--mut:#4d5c73;--acc:#1b4fa8}
+@media (prefers-color-scheme:dark){:root{--ink:#e6eef9;--bg:#0b1522;--card:#162435;--mut:#a3b3ca;--acc:#8dbbff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+main{max-width:760px;margin:0 auto;padding:32px 18px 60px}
+h1{font-size:26px;margin:0 0 4px;color:var(--ink)}
+h2{font-size:19px;margin:20px 0 6px;color:var(--ink)}
 .d{color:var(--mut);font-size:14px}
-section{background:var(--card);border-radius:16px;padding:6px 20px 16px;margin-top:16px}
-a{color:var(--acc);overflow-wrap:anywhere}
-table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
-th,td{border-bottom:1px solid rgba(128,128,128,.3);padding:8px 10px;text-align:left;vertical-align:top}
-td,th{overflow-wrap:break-word}@media(max-width:480px){table,tbody,tr,td{display:block;width:auto}table tr:first-child{display:none}tr{border:1px solid #d5dae3;border-radius:8px;margin:0 0 10px;padding:4px 0}td{border:none!important;padding:4px 10px}td::before{content:attr(data-label);display:block;font-weight:600;font-size:.85em;opacity:.75}}</style></head><body><main>
+section{background:var(--card);color:var(--ink);border-radius:16px;padding:6px 20px 16px;margin-top:16px}
+a{color:var(--acc)}
+.t{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+th,td{border-bottom:1px solid rgba(128,128,128,.35);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink)}
+li{margin:4px 0}
+</style></head><body><main>
 <h1>Politique de confidentialité</h1>
-<p class="d">Application « Alertes Pluie &amp; Vent » (<code>fr.byinnovation.meteo</code>) · Dernière mise à jour : 18 octobre 2026</p>
+<p class="d">Application « Alertes Pluie &amp; Vent » pour Android et iPhone (<code>fr.byinnovation.meteo</code>) · Dernière mise à jour : 18 décembre 2026</p>
 
 <section>
-<h2>1. Qui sommes-nous ?</h2>
-<p>L'application est éditée par <strong>BY INNOVATION – Yannick Berthelot</strong> (EI), SIRET 789 524 691 00035, siège : 46 rue de Ponthieu, 75008 Paris.<br>
-Contact : <a href="mailto:contact.byinnovation+meteo@gmail.com">contact.byinnovation+meteo@gmail.com</a></p>
+<h2>1. Qui édite l'application ?</h2>
+<p><strong>BY INNOVATION – Yannick Berthelot</strong><br>
+Contact : <a href="mailto:contact.byinnovation@gmail.com">contact.byinnovation@gmail.com</a><br>
+<a href="https://yann2bert-dev.github.io/legal/meteo/mentions-legales.html">Mentions légales</a></p>
 </section>
 
 <section>
 <h2>2. En résumé</h2>
-<p>L'application <strong>ne collecte aucune donnée personnelle</strong> : pas de compte, pas de publicité, pas de statistiques d'usage, pas de rapport de plantage. Tes villes, tes réglages et l'historique des pluies restent <strong>uniquement sur ton téléphone</strong>. L'éditeur n'a pas de serveur et ne reçoit rien.</p>
-</section>
-
-<section>
-<h2>3. Ce qui est enregistré sur ton téléphone</h2>
-<p>Les villes que tu choisis (nom et coordonnées), tes réglages de notification, l'historique de pluie et de vent de ces villes, et la configuration de tes widgets. Ces informations ne quittent pas ton appareil. Tu peux tout effacer depuis l'écran « À propos » (bouton « Effacer toutes mes données »), ou en désinstallant l'application.</p>
-</section>
-
-<section>
-<h2>4. Services tiers contactés par l'application</h2>
-<p>Pour fonctionner, l'application interroge des services extérieurs. Ils reçoivent les informations techniques indiquées ci-dessous, ainsi que ton adresse IP, comme tout service internet. Toutes les connexions sont chiffrées (HTTPS).</p>
-<table>
-<tr><th>Service</th><th>Données reçues</th><th>Pourquoi</th></tr>
-<tr><td data-label="Service"><a href="https://open-meteo.com/en/terms">Open-Meteo.com</a></td><td data-label="Données reçues">Coordonnées de la ville consultée ; nom de ville saisi (recherche)</td><td data-label="Pourquoi">Prévisions météo et recherche de villes</td></tr>
-<tr><td data-label="Service"><a href="https://www.rainviewer.com/privacy.html">RainViewer</a></td><td data-label="Données reçues">Zone de carte affichée (vignettes)</td><td data-label="Pourquoi">Carte radar des pluies (écran facultatif)</td></tr>
-<tr><td data-label="Service"><a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a></td><td data-label="Données reçues">Zone de carte affichée (vignettes)</td><td data-label="Pourquoi">Fond de carte du radar (écran facultatif)</td></tr>
-<tr><td data-label="Service">Service de géocodage d'Android (Google Play Services)</td><td data-label="Données reçues">Position approximative, au toucher du bouton « Ajouter ma position »</td><td data-label="Pourquoi">Retrouver le nom de ta ville</td></tr>
-</table>
-<p>Ces services ont leur propre politique de confidentialité, accessible par les liens ci-dessus.</p>
-</section>
-
-<section>
-<h2>5. Permissions</h2>
 <ul>
-<li><strong>Notifications</strong> : pour t'envoyer les alertes. Demandée quand tu actives les notifications.</li>
-<li><strong>Localisation approximative</strong> : uniquement quand tu touches « Ajouter ma position », une seule fois, pour retrouver le nom de ta ville. Jamais utilisée en arrière-plan, jamais suivie, jamais enregistrée par l'éditeur. Tu peux aussi saisir ta ville à la main.</li>
-<li><strong>Internet</strong> : pour récupérer les prévisions.</li>
+<li>Pas de compte en ligne, pas de publicité, pas d'achat, pas d'outil de suivi ni de mesure d'audience dans l'application.</li>
+<li>Tes réglages, ton prénom et ton nom (facultatifs) et ton historique restent sur ton téléphone.</li>
+<li>Pour afficher la météo, les coordonnées des lieux consultés sont envoyées aux services listés au point 4. Si tu touches « Ici » ou « Ajouter ma position », ce lieu est ta position approximative.</li>
+<li>L'éditeur ne constitue aucun fichier sur toi et ne vend aucune donnée.</li>
 </ul>
 </section>
 
 <section>
-<h2>6. Conservation et partage</h2>
-<p>L'éditeur ne conserve aucune donnée te concernant. Il ne vend, ne loue et ne partage aucune donnée. Les données stockées sur ton téléphone y restent jusqu'à ce que tu les effaces.</p>
+<h2>3. Ce qui est enregistré sur ton téléphone</h2>
+<ul>
+<li>Tes villes (nom, code postal, coordonnées), tes seuils, tes alertes, tes horaires, ton thème et les réglages de tes widgets.</li>
+<li>L'historique de pluie et de vent de ces villes, et les dernières prévisions reçues.</li>
+<li>La liste des dernières notifications envoyées (Android).</li>
+<li>Ton prénom et ton nom, seulement si tu les saisis dans « Connexion ». Ils ne sont envoyés nulle part.</li>
+<li>Le dernier endroit trouvé avec « Ici », pour le widget (affiché 3 heures).</li>
+<li>Les pollens que tu as cochés. Sur Android, si tu le demandes, l'application Secours &amp; Praticiens peut transmettre ta liste d'allergies, après ton accord, pour cocher les pollens. Cette liste n'est pas envoyée sur Internet.</li>
+</ul>
 </section>
 
 <section>
-<h2>7. Tes droits</h2>
-<p>L'éditeur ne détenant aucune donnée personnelle te concernant, il n'y a rien à consulter, rectifier ou supprimer de son côté. Pour toute question, ou pour exercer tes droits (RGPD) auprès des services tiers cités, écris-nous à l'adresse de contact ci-dessus. Tu peux aussi saisir la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+<h2>4. Les services contactés</h2>
+<p>Comme tout service Internet, chacun voit l'adresse IP de l'appareil ou du serveur qui l'appelle. Les connexions sont chiffrées (HTTPS).</p>
+<div class="t"><table>
+<tr><th>Service</th><th>Ce qu'il reçoit</th><th>Pour quoi faire</th></tr>
+<tr><td>Serveur relais de l'application (hébergé par <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>)</td><td>Coordonnées du lieu consulté ; département ou station météo proche</td><td>Transmettre les demandes à Météo-France (vigilance, mesures, radar) et, en secours, à Open-Meteo ; liste des décors des widgets</td></tr>
+<tr><td><a href="https://open-meteo.com/en/terms">Open-Meteo</a></td><td>Coordonnées du lieu consulté ; nom de ville tapé. En direct, ou par le relais si la réponse directe échoue</td><td>Prévisions, moyennes du climat, air, pollens, UV, recherche de villes</td></tr>
+<tr><td>geo.api.gouv.fr</td><td>Nom ou code postal tapé ; coordonnées du lieu</td><td>Trouver la commune</td></tr>
+<tr><td>Service d'adresses du téléphone (Google sur Android, Apple sur iPhone)</td><td>Coordonnées du lieu et de points autour</td><td>Nom de la ville ; départements voisins pour la vigilance</td></tr>
+<tr><td>Hub'Eau et Géorisques (services publics français)</td><td>Code de la commune ; zone autour du lieu</td><td>Eau du robinet, rivières, risques de la commune</td></tr>
+<tr><td>data.gouv.fr</td><td>Rien sur le lieu : le fichier est téléchargé en entier</td><td>Qualité des eaux de baignade</td></tr>
+<tr><td>MeteoAlarm, ECDC, National Weather Service, Environnement Canada, GDACS</td><td>Coordonnées ou pays du lieu, seulement hors de France</td><td>Avis officiels hors de France</td></tr>
+<tr><td><a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a></td><td>Zone de carte affichée</td><td>Fond de carte du radar</td></tr>
+<tr><td>cdnjs (Cloudflare)</td><td>Rien sur le lieu</td><td>Outil d'affichage de la carte (Leaflet)</td></tr>
+</table></div>
+<p>Les liens que tu touches (Météo-France, sites officiels, magasins d'applications) s'ouvrent selon les règles de ces sites.</p>
 </section>
 
 <section>
-<h2>8. Enfants</h2>
-<p>L'application ne s'adresse pas spécifiquement aux enfants et ne collecte aucune donnée sur eux.</p>
+<h2>5. Ta position</h2>
+<ul>
+<li>Position approximative seulement, lue une fois quand tu touches « Ici », « Ajouter ma position » ou « Utiliser ma position une fois ».</li>
+<li>Jamais lue en arrière-plan, jamais suivie. Les vérifications automatiques utilisent les villes enregistrées.</li>
+<li>Elle est facultative : tu peux taper une ville. Tu peux retirer l'autorisation à tout moment dans les réglages du téléphone.</li>
+</ul>
 </section>
 
 <section>
-<h2>9. Avertissement sur les prévisions</h2>
-<p>Les prévisions et les niveaux de fiabilité sont indicatifs. L'application ne doit pas servir à prendre des décisions de sécurité des personnes : consulte les vigilances officielles de Météo-France.</p>
+<h2>6. Autorisations</h2>
+<ul>
+<li><strong>Notifications</strong> : envoyer les alertes que tu as choisies.</li>
+<li><strong>Position approximative</strong> : voir le point 5.</li>
+<li><strong>Internet</strong> : recevoir les prévisions.</li>
+<li><strong>Démarrage du téléphone</strong> (Android) : remettre l'heure du résumé du matin après un redémarrage.</li>
+</ul>
 </section>
 
 <section>
-<h2>10. Modifications</h2>
-<p>Cette politique peut évoluer avec l'application. La date de mise à jour figure en haut de la page.</p>
+<h2>7. Durée de conservation et destinataires</h2>
+<ul>
+<li><strong>Sur ton téléphone</strong> : jusqu'à ce que tu effaces ou désinstalles.</li>
+<li><strong>Serveur relais</strong> : son programme n'enregistre ni position ni adresse IP. Une réponse météo peut rester jusqu'à 15 minutes en mémoire temporaire, sans lien avec toi. L'hébergeur fournit des compteurs techniques globaux (nombre d'appels).</li>
+<li><strong>Open-Meteo</strong> : ses journaux techniques peuvent contenir l'adresse IP et des coordonnées ; il indique les effacer après 90 jours.</li>
+<li><strong>Autres services</strong> : selon leurs propres règles. Certains peuvent être situés hors de l'Union européenne.</li>
+</ul>
+</section>
+
+<section>
+<h2>8. Effacer tes données</h2>
+<ul>
+<li><strong>Android</strong> : Plus › À propos et mentions légales › Confidentialité › « Effacer toutes mes données », ou désinstaller l'application.</li>
+<li><strong>iPhone</strong> : supprimer l'application.</li>
+<li>Partager une alerte ou exporter tes réglages ne se fait qu'à ta demande, vers le destinataire que tu choisis.</li>
+</ul>
+</section>
+
+<section>
+<h2>9. Tes droits</h2>
+<p>Les demandes météo servent à fournir le service que tu utilises ; la position repose sur ton autorisation. Pour une question ou pour exercer tes droits (accès, rectification, effacement, opposition), écris à <a href="mailto:contact.byinnovation@gmail.com">contact.byinnovation@gmail.com</a>. Tu peux aussi saisir la <a href="https://www.cnil.fr">CNIL</a>.</p>
+</section>
+
+<section>
+<h2>10. Enfants</h2>
+<p>L'application ne s'adresse pas spécifiquement aux enfants.</p>
+</section>
+
+<section>
+<h2>11. Application indépendante</h2>
+<p>Cette application n'est pas une application officielle et ne représente aucun organisme public. Les prévisions sont indicatives. Pour la sécurité des personnes, suis la vigilance officielle : <a href="https://vigilance.meteofrance.fr">vigilance.meteofrance.fr</a>.</p>
+</section>
+
+<section>
+<h2>12. Modifications</h2>
+<p>Cette page évolue avec l'application. Sa date de mise à jour figure en haut.</p>
 </section>
 </main></body></html>
