@@ -32,7 +32,7 @@ li{margin:4px 0}
 <ul>
 <li>No online account. Some versions show advertising from Google, with your consent where the law requires it; an optional subscription removes it.</li>
 <li>Your settings, your first and last name (optional) and your history stay on your phone.</li>
-<li>To show the weather, the coordinates of the places you view are sent to the services listed in section 4. If you tap “Here” or “Add my location”, that place is your approximate position.</li>
+<li>To show the weather, the coordinates of the places you view are sent to the services described in section 4. If you tap “Here” or “Add my location”, that place is your approximate position.</li>
 <li>The publisher builds no file about you and sells no data.</li>
 </ul>
 </section>
@@ -45,15 +45,21 @@ li{margin:4px 0}
 <li>The list of the latest notifications sent.</li>
 <li>Your first and last name, only if you enter them in the sign-in screen. They are not sent anywhere.</li>
 <li>The last place found with “Here”, for the widget (shown for 3 hours).</li>
-<li>The pollens you have ticked. On Android, if you ask for it, the Secours &amp; Praticiens app can pass on your list of allergies, after your consent, to tick the pollens. This list is not sent over the Internet.</li>
+<li>The pollens you have ticked. They are not sent anywhere.</li>
 </ul>
 </section>
 
 <section>
 <h2>4. Services contacted</h2>
 <p>Like any Internet service, each one sees the IP address of the device or server that calls it. Connections are encrypted (HTTPS).</p>
-<div class="t"><table><tr><th>Service</th><th>What it receives</th><th>Purpose</th></tr><tr><td>The app's relay server (hosted by Cloudflare)</td><td>Coordinates of the place viewed; nearby department or weather station</td><td>Passing requests on to Météo-France (warnings, measurements, radar) and, as a backup, to Open-Meteo; list of widget decorations</td></tr><tr><td>Open-Meteo</td><td>Coordinates of the place viewed; city name typed. Directly, or through the relay if the direct call fails</td><td>Forecasts, climate averages, air, pollen, UV, city search</td></tr><tr><td>geo.api.gouv.fr</td><td>Name or postcode typed; coordinates of the place</td><td>Finding the French municipality</td></tr><tr><td>The phone's address service (Google on Android, Apple on iPhone)</td><td>Coordinates of the place and of points around it</td><td>Name of the city; neighbouring departments for warnings</td></tr><tr><td>Hub'Eau and Géorisques (French public services)</td><td>Municipality code; area around the place</td><td>Tap water, rivers, local risks</td></tr><tr><td>data.gouv.fr</td><td>Nothing about the place: the whole file is downloaded</td><td>Bathing water quality</td></tr><tr><td>MeteoAlarm, ECDC, National Weather Service, Environment Canada, GDACS</td><td>Coordinates or country of the place, only outside France</td><td>Official warnings outside France</td></tr><tr><td>OpenStreetMap</td><td>Map area shown</td><td>Radar base map</td></tr><tr><td>cdnjs (Cloudflare)</td><td>Nothing about the place</td><td>Map display tool (Leaflet)</td></tr></table></div>
-<p>Links you tap (Météo-France, official sites, app stores) open under the rules of those sites.</p>
+<div class="t"><table>
+<tr><th>Type of service</th><th>What it receives</th><th>Purpose</th></tr>
+<tr><td>Weather and environment services, including public bodies</td><td>Coordinates or municipality of the place viewed; city name typed</td><td>Forecasts, warnings, air, pollen, water, local risks, city search</td></tr>
+<tr><td>The app's technical server and its host</td><td>Coordinates of the place viewed; nearby department or weather station</td><td>Passing on some of the weather requests</td></tr>
+<tr><td>Address services, including the phone's own (Google or Apple)</td><td>Name or postcode typed; coordinates of the place and of points around it</td><td>Finding the municipality</td></tr>
+<tr><td>Map services</td><td>Map area shown</td><td>Radar base map</td></tr>
+</table></div>
+<p>The data sources and their licences are listed in the app: More › “Data sources”. Links you tap open under the rules of the sites visited.</p>
 </section>
 
 <section><h2>Advertising and subscription</h2><ul><li>When advertising is shown, it comes from <b>Google (AdMob)</b>. Google receives the IP address, the phone's advertising ID, technical information about the device and the ads seen or tapped. It uses them to choose and measure ads and to prevent fraud.</li><li>A window asks for your consent before the first ad. You can change it at any time: More › “My advertising choices”.</li><li>The app sends Google AdMob neither your places, nor your position, nor your first or last name.</li><li>The “ad-free” subscription is paid through Google Play or the App Store. The publisher never sees your bank card. The app only keeps the “subscriber” status on your phone.</li><li><a href="https://policies.google.com/technologies/partner-sites">How Google uses this information</a></li></ul></section>
@@ -80,8 +86,8 @@ li{margin:4px 0}
 <h2>7. Retention and recipients</h2>
 <ul>
 <li>On your phone: until you erase the data or uninstall the app.</li>
-<li>Relay server: its program records neither position nor IP address. A weather response may stay in temporary memory for up to 15 minutes, with no link to you. The host provides overall technical counters (number of calls).</li>
-<li>Open-Meteo: its technical logs may contain the IP address and coordinates; it states that they are deleted after 90 days.</li>
+<li>Technical server: its program records neither position nor IP address. A weather response may stay in temporary memory for up to 15 minutes, with no link to you. The host provides overall technical counters (number of calls).</li>
+<li>Forecast service: its technical logs may contain the IP address and coordinates; it states that they are deleted after 90 days.</li>
 <li>Other services: under their own rules. Some may be located outside the European Union.</li>
 </ul>
 </section>
