@@ -1,0 +1,16 @@
+{
+    "android":  {
+                    "niveau":  "0",
+                    "essai":  "B",
+                    "bandeau":  "ca-app-pub-1775108840808178/8454903494",
+                    "encadre":  "ca-app-pub-1775108840808178/9201843108",
+                    "page":  ""
+                },
+    "ios":  {
+                "niveau":  "0",
+                "essai":  "B",
+                "bandeau":  "",
+                "encadre":  "",
+                "page":  ""
+            }
+}
