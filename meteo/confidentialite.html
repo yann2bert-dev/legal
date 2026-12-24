@@ -34,7 +34,7 @@ Contact : <a href="mailto:contact.byinnovation@gmail.com">contact.byinnovation@g
 <ul>
 <li>Pas de compte en ligne. Certaines versions affichent de la publicité de Google, avec ton accord quand la loi le demande ; un abonnement facultatif la retire.</li>
 <li>Tes réglages, ton prénom et ton nom (facultatifs) et ton historique restent sur ton téléphone.</li>
-<li>Pour afficher la météo, les coordonnées des lieux consultés sont envoyées aux services listés au point 4. Si tu touches « Ici » ou « Ajouter ma position », ce lieu est ta position approximative.</li>
+<li>Pour afficher la météo, les coordonnées des lieux consultés sont envoyées aux services décrits au point 4. Si tu touches « Ici » ou « Ajouter ma position », ce lieu est ta position approximative.</li>
 <li>L'éditeur ne constitue aucun fichier sur toi et ne vend aucune donnée.</li>
 </ul>
 </section>
@@ -47,7 +47,7 @@ Contact : <a href="mailto:contact.byinnovation@gmail.com">contact.byinnovation@g
 <li>La liste des dernières notifications envoyées.</li>
 <li>Ton prénom et ton nom, seulement si tu les saisis dans « Connexion ». Ils ne sont envoyés nulle part.</li>
 <li>Le dernier endroit trouvé avec « Ici », pour le widget (affiché 3 heures).</li>
-<li>Les pollens que tu as cochés. Sur Android, si tu le demandes, l'application Secours &amp; Praticiens peut transmettre ta liste d'allergies, après ton accord, pour cocher les pollens. Cette liste n'est pas envoyée sur Internet.</li>
+<li>Les pollens que tu as cochés. Ils ne sont envoyés nulle part.</li>
 </ul>
 </section>
 
@@ -55,18 +55,13 @@ Contact : <a href="mailto:contact.byinnovation@gmail.com">contact.byinnovation@g
 <h2>4. Les services contactés</h2>
 <p>Comme tout service Internet, chacun voit l'adresse IP de l'appareil ou du serveur qui l'appelle. Les connexions sont chiffrées (HTTPS).</p>
 <div class="t"><table>
-<tr><th>Service</th><th>Ce qu'il reçoit</th><th>Pour quoi faire</th></tr>
-<tr><td>Serveur relais de l'application (hébergé par <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>)</td><td>Coordonnées du lieu consulté ; département ou station météo proche</td><td>Transmettre les demandes à Météo-France (vigilance, mesures, radar) et, en secours, à Open-Meteo ; liste des décors des widgets</td></tr>
-<tr><td><a href="https://open-meteo.com/en/terms">Open-Meteo</a></td><td>Coordonnées du lieu consulté ; nom de ville tapé. En direct, ou par le relais si la réponse directe échoue</td><td>Prévisions, moyennes du climat, air, pollens, UV, recherche de villes</td></tr>
-<tr><td>geo.api.gouv.fr</td><td>Nom ou code postal tapé ; coordonnées du lieu</td><td>Trouver la commune</td></tr>
-<tr><td>Service d'adresses du téléphone (Google sur Android, Apple sur iPhone)</td><td>Coordonnées du lieu et de points autour</td><td>Nom de la ville ; départements voisins pour la vigilance</td></tr>
-<tr><td>Hub'Eau et Géorisques (services publics français)</td><td>Code de la commune ; zone autour du lieu</td><td>Eau du robinet, rivières, risques de la commune</td></tr>
-<tr><td>data.gouv.fr</td><td>Rien sur le lieu : le fichier est téléchargé en entier</td><td>Qualité des eaux de baignade</td></tr>
-<tr><td>MeteoAlarm, ECDC, National Weather Service, Environnement Canada, GDACS</td><td>Coordonnées ou pays du lieu, seulement hors de France</td><td>Avis officiels hors de France</td></tr>
-<tr><td><a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a></td><td>Zone de carte affichée</td><td>Fond de carte du radar</td></tr>
-<tr><td>cdnjs (Cloudflare)</td><td>Rien sur le lieu</td><td>Outil d'affichage de la carte (Leaflet)</td></tr>
+<tr><th>Type de service</th><th>Ce qu'il reçoit</th><th>Pour quoi faire</th></tr>
+<tr><td>Services de météo et d'environnement, dont des services publics</td><td>Coordonnées ou commune du lieu consulté ; nom de ville tapé</td><td>Prévisions, vigilance, air, pollens, eau, risques, recherche de villes</td></tr>
+<tr><td>Serveur technique de l'application et son hébergeur</td><td>Coordonnées du lieu consulté ; département ou station météo proche</td><td>Transmettre une partie des demandes météo</td></tr>
+<tr><td>Services d'adresses, dont celui du téléphone (Google ou Apple)</td><td>Nom ou code postal tapé ; coordonnées du lieu et de points autour</td><td>Trouver la commune</td></tr>
+<tr><td>Services de cartes</td><td>Zone de carte affichée</td><td>Fond de carte du radar</td></tr>
 </table></div>
-<p>Les liens que tu touches (Météo-France, sites officiels, magasins d'applications) s'ouvrent selon les règles de ces sites.</p>
+<p>Les sources des données et leurs licences sont citées dans l'application : Plus › « Sources des données ». Les liens que tu touches s'ouvrent selon les règles des sites visités.</p>
 </section>
 
 <section><h2>Publicité et abonnement</h2><ul><li>Quand la publicité est affichée, elle vient de <b>Google (AdMob)</b>. Google reçoit l'adresse IP, l'identifiant publicitaire du téléphone, des informations techniques sur l'appareil et les annonces vues ou touchées. Il s'en sert pour choisir et mesurer les annonces, et éviter les fraudes.</li><li>Une fenêtre te demande ton accord avant la première annonce. Tu peux le changer à tout moment : Plus › « Mes choix de publicité ».</li><li>L'application n'envoie à Google AdMob ni tes villes, ni ta position, ni ton prénom, ni ton nom.</li><li>L'abonnement « sans publicité » se paie dans Google Play ou l'App Store. L'éditeur ne voit jamais ta carte bancaire. L'application garde seulement l'information « abonné » sur ton téléphone.</li><li><a href="https://policies.google.com/technologies/partner-sites">Comment Google utilise ces informations</a></li></ul></section>
@@ -93,8 +88,8 @@ Contact : <a href="mailto:contact.byinnovation@gmail.com">contact.byinnovation@g
 <h2>7. Durée de conservation et destinataires</h2>
 <ul>
 <li><strong>Sur ton téléphone</strong> : jusqu'à ce que tu effaces ou désinstalles.</li>
-<li><strong>Serveur relais</strong> : son programme n'enregistre ni position ni adresse IP. Une réponse météo peut rester jusqu'à 15 minutes en mémoire temporaire, sans lien avec toi. L'hébergeur fournit des compteurs techniques globaux (nombre d'appels).</li>
-<li><strong>Open-Meteo</strong> : ses journaux techniques peuvent contenir l'adresse IP et des coordonnées ; il indique les effacer après 90 jours.</li>
+<li><strong>Serveur technique</strong> : son programme n'enregistre ni position ni adresse IP. Une réponse météo peut rester jusqu'à 15 minutes en mémoire temporaire, sans lien avec toi. L'hébergeur fournit des compteurs techniques globaux (nombre d'appels).</li>
+<li><strong>Service de prévisions</strong> : ses journaux techniques peuvent contenir l'adresse IP et des coordonnées ; il indique les effacer après 90 jours.</li>
 <li><strong>Autres services</strong> : selon leurs propres règles. Certains peuvent être situés hors de l'Union européenne.</li>
 </ul>
 </section>

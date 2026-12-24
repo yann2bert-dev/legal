@@ -32,7 +32,7 @@ li{margin:4px 0}
 <ul>
 <li>Sin cuenta en línea. Algunas versiones muestran publicidad de Google, con tu consentimiento cuando la ley lo exige; una suscripción opcional la quita.</li>
 <li>Tus ajustes, tu nombre y apellidos (opcionales) y tu historial se quedan en tu teléfono.</li>
-<li>Para mostrar el tiempo, las coordenadas de los lugares consultados se envían a los servicios del punto 4. Si tocas «Aquí» o «Añadir mi ubicación», ese lugar es tu posición aproximada.</li>
+<li>Para mostrar el tiempo, las coordenadas de los lugares consultados se envían a los servicios descritos en el punto 4. Si tocas «Aquí» o «Añadir mi ubicación», ese lugar es tu posición aproximada.</li>
 <li>El editor no crea ningún fichero sobre ti y no vende ningún dato.</li>
 </ul>
 </section>
@@ -45,15 +45,21 @@ li{margin:4px 0}
 <li>La lista de las últimas notificaciones enviadas.</li>
 <li>Tu nombre y apellidos, solo si los escribes en la pantalla de conexión. No se envían a ningún sitio.</li>
 <li>El último lugar encontrado con «Aquí», para el widget (se muestra 3 horas).</li>
-<li>Los pólenes que has marcado. En Android, si lo pides, la aplicación Secours &amp; Praticiens puede transmitir tu lista de alergias, con tu consentimiento, para marcar los pólenes. Esa lista no se envía por Internet.</li>
+<li>Los pólenes que has marcado. No se envían a ningún sitio.</li>
 </ul>
 </section>
 
 <section>
 <h2>4. Servicios contactados</h2>
 <p>Como cualquier servicio de Internet, cada uno ve la dirección IP del dispositivo o del servidor que lo llama. Las conexiones van cifradas (HTTPS).</p>
-<div class="t"><table><tr><th>Servicio</th><th>Lo que recibe</th><th>Para qué</th></tr><tr><td>Servidor de enlace de la aplicación (alojado por Cloudflare)</td><td>Coordenadas del lugar consultado; departamento o estación meteorológica cercana</td><td>Transmitir las peticiones a Météo-France (avisos, mediciones, radar) y, como respaldo, a Open-Meteo; lista de decoraciones de los widgets</td></tr><tr><td>Open-Meteo</td><td>Coordenadas del lugar consultado; nombre de ciudad escrito. Directamente, o por el servidor de enlace si falla la respuesta directa</td><td>Previsiones, medias climáticas, aire, polen, UV, búsqueda de ciudades</td></tr><tr><td>geo.api.gouv.fr</td><td>Nombre o código postal escrito; coordenadas del lugar</td><td>Encontrar el municipio francés</td></tr><tr><td>Servicio de direcciones del teléfono (Google en Android, Apple en iPhone)</td><td>Coordenadas del lugar y de puntos cercanos</td><td>Nombre de la ciudad; departamentos vecinos para los avisos</td></tr><tr><td>Hub'Eau y Géorisques (servicios públicos franceses)</td><td>Código del municipio; zona alrededor del lugar</td><td>Agua del grifo, ríos, riesgos del municipio</td></tr><tr><td>data.gouv.fr</td><td>Nada sobre el lugar: se descarga el archivo completo</td><td>Calidad de las aguas de baño</td></tr><tr><td>MeteoAlarm, ECDC, National Weather Service, Environment Canada, GDACS</td><td>Coordenadas o país del lugar, solo fuera de Francia</td><td>Avisos oficiales fuera de Francia</td></tr><tr><td>OpenStreetMap</td><td>Zona del mapa mostrada</td><td>Mapa de fondo del radar</td></tr><tr><td>cdnjs (Cloudflare)</td><td>Nada sobre el lugar</td><td>Herramienta para mostrar el mapa (Leaflet)</td></tr></table></div>
-<p>Los enlaces que tocas (Météo-France, sitios oficiales, tiendas de aplicaciones) se abren según las reglas de esos sitios.</p>
+<div class="t"><table>
+<tr><th>Tipo de servicio</th><th>Lo que recibe</th><th>Para qué</th></tr>
+<tr><td>Servicios de meteorología y medio ambiente, incluidos servicios públicos</td><td>Coordenadas o municipio del lugar consultado; nombre de ciudad escrito</td><td>Previsiones, avisos, aire, polen, agua, riesgos, búsqueda de ciudades</td></tr>
+<tr><td>Servidor técnico de la aplicación y su proveedor de alojamiento</td><td>Coordenadas del lugar consultado; departamento o estación meteorológica cercana</td><td>Transmitir una parte de las peticiones meteorológicas</td></tr>
+<tr><td>Servicios de direcciones, incluido el del teléfono (Google o Apple)</td><td>Nombre o código postal escrito; coordenadas del lugar y de puntos cercanos</td><td>Encontrar el municipio</td></tr>
+<tr><td>Servicios de mapas</td><td>Zona del mapa mostrada</td><td>Mapa de fondo del radar</td></tr>
+</table></div>
+<p>Las fuentes de los datos y sus licencias se citan en la aplicación: Más › «Fuentes de los datos». Los enlaces que tocas se abren según las reglas de los sitios visitados.</p>
 </section>
 
 <section><h2>Publicidad y suscripción</h2><ul><li>Cuando se muestra publicidad, procede de <b>Google (AdMob)</b>. Google recibe la dirección IP, el identificador publicitario del teléfono, información técnica del dispositivo y los anuncios vistos o tocados. Los usa para elegir y medir los anuncios y evitar fraudes.</li><li>Una ventana te pide tu consentimiento antes del primer anuncio. Puedes cambiarlo en cualquier momento: Más › «Mis opciones de publicidad».</li><li>La aplicación no envía a Google AdMob ni tus ciudades, ni tu posición, ni tu nombre o apellidos.</li><li>La suscripción «sin publicidad» se paga en Google Play o en el App Store. El editor nunca ve tu tarjeta bancaria. La aplicación solo guarda el estado «suscrito» en tu teléfono.</li><li><a href="https://policies.google.com/technologies/partner-sites">Cómo usa Google esta información</a></li></ul></section>
@@ -80,8 +86,8 @@ li{margin:4px 0}
 <h2>7. Conservación y destinatarios</h2>
 <ul>
 <li>En tu teléfono: hasta que borres los datos o desinstales la aplicación.</li>
-<li>Servidor de enlace: su programa no registra ni la posición ni la dirección IP. Una respuesta meteorológica puede quedar hasta 15 minutos en memoria temporal, sin relación contigo. El proveedor ofrece contadores técnicos globales (número de llamadas).</li>
-<li>Open-Meteo: sus registros técnicos pueden contener la dirección IP y coordenadas; indica que los borra a los 90 días.</li>
+<li>Servidor técnico: su programa no registra ni la posición ni la dirección IP. Una respuesta meteorológica puede quedar hasta 15 minutos en memoria temporal, sin relación contigo. El proveedor ofrece contadores técnicos globales (número de llamadas).</li>
+<li>Servicio de previsiones: sus registros técnicos pueden contener la dirección IP y coordenadas; indica que los borra a los 90 días.</li>
 <li>Otros servicios: según sus propias reglas. Algunos pueden estar fuera de la Unión Europea.</li>
 </ul>
 </section>
